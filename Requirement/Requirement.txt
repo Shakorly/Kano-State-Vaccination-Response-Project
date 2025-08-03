@@ -1,0 +1,64 @@
+
+1. Project Background
+
+The Kano Primary Health Centre (KPHC) in Kano State is the designated hub for an urgent Oral Cholera Vaccine (OCV) campaign in response to a severe outbreak. The centre serves a densely populated urban area of over 400,000 people. Historically, the PHC has relied on a fragmented system of paper-based ledgers and standalone Excel files for all patient and immunization data. This legacy system has led to critical failures, including an inability to track patient vaccination status across different visits, frequent stockouts of essential supplies due to a lack of inventory tracking, and an average reporting delay of two weeks to the State Ministry of Health.
+
+2. The Core Challenge & Project Goal
+
+The ongoing cholera outbreak and the resulting mass vaccination campaign have overwhelmed the PHC's manual systems. The primary goal is to design, model, and create a proof-of-concept for a centralized Patient and Vaccination Management System. This system must solve the immediate problems of the vaccination drive and also serve as a scalable foundation for managing patient data and other health programs in the future.
+
+3. Key Problems to Solve
+
+Inefficient Patient Registration: A long, paper-based registration process is causing dangerously long queues, discouraging residents from getting vaccinated. There is no system to identify if a patient has already received the first of the two required OCV doses.
+
+Lack of Real-time Reporting: The Kano State Public Health Emergency Operations Centre (EOC) and the Nigeria Centre for Disease Control and Prevention (NCDC) require daily updates on vaccination progress to make timely decisions about resource allocation and public health messaging. The current manual tallying process makes this impossible.
+
+Poor Inventory Management: There is no accurate, real-time count of OCV vials, syringes, and diluents. This has already led to a one-day halt in vaccinations due to an unexpected stockout, eroding public trust.
+
+Ineffective Resource Allocation: Without accurate geographic data, vaccination teams and mobile outreach units are being dispatched based on anecdotal evidence rather than data, leading to some areas being underserved while others are revisited unnecessarily.
+
+4. Stakeholders & Their Data Needs
+
+Stakeholder	Role	Key Data Needs / Questions
+NCDC / State EOC	National/State Response Coordination	- Daily total number of people vaccinated (Dose 1 vs. Dose 2). Demographic breakdown (age, gender) of vaccinated individuals. Geographic breakdown of vaccination rates by ward and settlement.Identification of hotspot areas with low uptake.
+PHC Director	Clinic Management	- Real-time view of vaccine inventory levels and expiry dates.Daily patient throughput and average wait times.Staffing efficiency: Number of vaccinations per nurse/CHEW per day.Tracking of Adverse Events Following Immunization (AEFI).
+Vaccination Nurses / CHEWs	Frontline Health Workers	- Quick and easy patient look-up and registration.A simple interface to record vaccination details. Access to a patient's vaccination history (e.g., "Has this person received Dose 1?").
+Data Officer / HIM Officer	Data Management & Reporting	- A secure, centralized database to eliminate data fragmentation.Tools for easy data validation and cleaning. Automated generation of daily, weekly, and monthly reports.
+5. System & Data Requirements
+
+The new system must be built upon a robust data model that can capture the following information:
+
+Patient Data: Patient ID (newly generated), Full Name, Phone Number, Date of Birth, Gender, Residential Address (Ward, Street), National Identification Number (NIN - if available).
+
+Vaccination Event Data: Event ID, Patient ID, Vaccine Name (e.g., OCV), Dose Number (1 or 2), Vaccination Date, Administering Staff ID, Location (PHC or Mobile Unit).
+
+Vaccine Inventory Data: Vaccine Type, Batch Number, Expiry Date, Quantity Received, Quantity Used, Quantity Remaining.
+
+Healthcare Staff Data: Staff ID, Full Name, Role (Nurse, CHEW, Data Officer).
+
+6. Constraints & Environmental Challenges
+
+Intermittent Connectivity: The solution must have an offline-first capability. Health workers in the field and at the PHC need to be able to register patients and log vaccinations without a constant internet connection. Data should sync to a central server whenever a connection becomes available.
+
+Power Supply: The system should be able to run on devices with long battery life (like tablets or rugged smartphones) and have low power consumption.
+
+Varying Digital Literacy: The user interface for frontline health workers must be extremely simple, intuitive, and available in local languages (Hausa) if possible.
+
+Data Security & Privacy: The system must comply with Nigeria's Data Protection Regulation (NDPR), ensuring all patient-identifiable information is encrypted and securely stored.
+
+7. Your Task: The Deliverables
+
+As a data consultant, you are required to develop a comprehensive solution presented as a portfolio project. Your submission should include the following three parts:
+
+Part 1: The Data Model
+Design a relational database schema (an Entity-Relationship Diagram - ERD) for the system. Clearly define the tables, columns (with data types), primary keys, and foreign keys that connect the tables. Justify your design choices.
+
+Part 2: The Management Dashboard
+Create an interactive dashboard using a tool like Power BI or Tableau. This dashboard should be designed for the PHC Director and the State EOC. It must visualize the answers to their key data needs listed in the stakeholder table above. Include filters for date, ward, and dose number.
+
+Part 3: Actionable Insights & Recommendations
+Using a sample dataset (which you can create), perform an analysis to answer the following critical questions. Present your findings in a short, clear report:
+
+"Based on the first week of data, which three wards have the lowest vaccination uptake per capita and should be prioritized for a targeted mobile outreach campaign next week?"
+
+"What is the current vaccine utilization rate? Based on the daily average, project the date we will run out of our current stock if no new vials are received.
